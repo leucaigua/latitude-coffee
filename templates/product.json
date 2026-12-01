@@ -381,6 +381,7 @@
             "text_9QtMKj": {
               "type": "text",
               "name": "t:names.text",
+              "disabled": true,
               "settings": {
                 "text": "<p><strong>Black Friday: 20% OFF Your First Subscription Order</strong></p>",
                 "width": "100%",
@@ -396,7 +397,7 @@
                 "color": "var(--color-foreground)",
                 "text_color": "{{ settings.color_palette.background }}",
                 "background": true,
-                "background_color": "#412F1D",
+                "background_color": "#412f1d",
                 "corner_radius": 10,
                 "padding-block-start": 0,
                 "padding-block-end": 0,
