@@ -327,69 +327,6 @@
         "pad_top": 64,
         "pad_bottom": 64
       }
-    },
-    "section_nWjPfd": {
-      "type": "section",
-      "blocks": {
-        "video_LAYfwT": {
-          "type": "video",
-          "name": "t:names.video",
-          "settings": {
-            "source": "uploaded",
-            "video": "shopify://files/videos/Farm Direct Kenya LatitudeCoffee.com.mp4",
-            "video_autoplay": false,
-            "video_loop": false,
-            "alt": "",
-            "custom_width": 100,
-            "custom_width_mobile": 100,
-            "aspect_ratio": "16/9",
-            "border": "none",
-            "border_width": 1,
-            "border_opacity": 100,
-            "border_color": "",
-            "border_radius": 0,
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {}
-        }
-      },
-      "block_order": [
-        "video_LAYfwT"
-      ],
-      "name": "t:names.video_section",
-      "settings": {
-        "content_direction": "row",
-        "vertical_on_mobile": true,
-        "horizontal_alignment": "space-between",
-        "vertical_alignment": "center",
-        "align_baseline": false,
-        "horizontal_alignment_flex_direction_column": "flex-start",
-        "vertical_alignment_flex_direction_column": "center",
-        "gap": 16,
-        "section_width": "page-width",
-        "section_height": "",
-        "section_height_custom": 50,
-        "background_media": "none",
-        "background_color": "",
-        "video_position": "cover",
-        "background_image_position": "cover",
-        "toggle_overlay": false,
-        "overlay_color": "#00000026",
-        "overlay_style": "solid",
-        "gradient_direction": "to top",
-        "border": "none",
-        "border_width": 1,
-        "border_opacity": 100,
-        "border_color": "",
-        "border_radius": 0,
-        "padding-block-start": 32,
-        "padding-block-end": 32,
-        "color_scheme": "",
-        "inherit_color_scheme": true
-      }
     }
   },
   "order": [
@@ -400,7 +337,6 @@
     "story_people",
     "gallery",
     "quote",
-    "journey",
-    "section_nWjPfd"
+    "journey"
   ]
 }
